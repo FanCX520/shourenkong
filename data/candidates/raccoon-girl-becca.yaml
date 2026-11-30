@@ -1,0 +1,26 @@
+id: raccoon-girl-becca
+title: Raccoon Girl Becca
+title_en: Raccoon Girl Becca
+cover: https://img.itch.zone/aW1nLzI3MzEwNTYzLnBuZw==/original/xt8DZj.png
+description: There's a Raccoon Girl in your backyard!
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Linux
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://demonward.itch.io/raccoon-girl-becca
+status: 进行中
+release_date: null
+updated_at: '2026-11-30'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/
