@@ -215,6 +215,11 @@
     "file": "fire-on-the-mountain.yaml"
   },
   {
+    "id": "flightless",
+    "title": "Flightless",
+    "file": "flightless.yaml"
+  },
+  {
     "id": "fox-flux-deluxe",
     "title": "fox flux DELUXE",
     "file": "fox-flux-deluxe.yaml"
@@ -558,6 +563,11 @@
     "id": "summer-yet-young",
     "title": "蘼夏未央 Summer Yet Young",
     "file": "summer-yet-young.yaml"
+  },
+  {
+    "id": "swansong",
+    "title": "Swansong",
+    "file": "swansong.yaml"
   },
   {
     "id": "syntaxia",

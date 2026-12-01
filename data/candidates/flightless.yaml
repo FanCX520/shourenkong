@@ -1,0 +1,27 @@
+id: flightless
+title: Flightless
+title_en: Flightless
+cover: https://img.itch.zone/aW1nLzMyMjg2MzQwLmdpZg==/original/rXV4y2.gif
+description: Longing for the blue skies
+species:
+- 其他
+rating: R18
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Linux
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://gatrgroh.itch.io/flightless
+status: 进行中
+release_date: null
+updated_at: '2026-12-01'
+source: itch
+nsfw: true
+notes: candidate from itch; review then move to data/games/

@@ -1,0 +1,27 @@
+id: swansong
+title: Swansong
+title_en: Swansong
+cover: https://img.itch.zone/aW1nLzMyNjI3NzIxLmdpZg==/original/TEvI5p.gif
+description: The new world begins TONIGHT!
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Linux
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://faintlyspotted.itch.io/swansong
+status: 进行中
+release_date: null
+updated_at: '2026-12-01'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/
