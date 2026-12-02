@@ -65,6 +65,11 @@
     "file": "best-friends-for-dinner.yaml"
   },
   {
+    "id": "bird-personality-test",
+    "title": "Bird Personality Test",
+    "file": "bird-personality-test.yaml"
+  },
+  {
     "id": "blobun-mini",
     "title": "Blobun Mini",
     "file": "blobun-mini.yaml"
@@ -280,6 +285,11 @@
     "file": "hypermancer.yaml"
   },
   {
+    "id": "i-have-a-crush-on-a-tcg-player",
+    "title": "I Have A Crush On A TCG Player (Demo)",
+    "file": "i-have-a-crush-on-a-tcg-player.yaml"
+  },
+  {
     "id": "ikigai-university",
     "title": "Ikigai University",
     "file": "ikigai-university.yaml"
@@ -433,6 +443,11 @@
     "id": "paranoia",
     "title": "PARANOIA",
     "file": "paranoia.yaml"
+  },
+  {
+    "id": "pawhaven",
+    "title": "Pawhaven: Figuring It Out",
+    "file": "pawhaven.yaml"
   },
   {
     "id": "penumbra-lane",

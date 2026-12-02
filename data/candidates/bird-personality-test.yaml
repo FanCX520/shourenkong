@@ -1,0 +1,26 @@
+id: bird-personality-test
+title: Bird Personality Test
+title_en: Bird Personality Test
+cover: https://img.itch.zone/aW1nLzMzMTIzOTQ1LnBuZw==/original/htNFBG.png
+description: What bird are you?
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Linux
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://rekion.itch.io/bird-personality-test
+status: 进行中
+release_date: null
+updated_at: '2026-12-02'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/
