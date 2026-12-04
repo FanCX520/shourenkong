@@ -1,0 +1,27 @@
+id: last-call-sutton-falls
+title: 'Last Call: Sutton Falls'
+title_en: 'Last Call: Sutton Falls'
+cover: https://img.itch.zone/aW1nLzMyOTk4NTc4LmdpZg==/original/PV4W8q.gif
+description: One last encore before the decade's slaughter. A Slasher FVN.
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Linux
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://woundedroar.itch.io/last-call-sutton-falls
+status: 进行中
+release_date: null
+updated_at: '2026-12-04'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/

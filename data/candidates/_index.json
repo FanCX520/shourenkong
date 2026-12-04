@@ -335,6 +335,11 @@
     "file": "kokuhaku-no-kotoba.yaml"
   },
   {
+    "id": "last-call-sutton-falls",
+    "title": "Last Call: Sutton Falls",
+    "file": "last-call-sutton-falls.yaml"
+  },
+  {
     "id": "leo",
     "title": "LEO - The Deity&#039;s Wish",
     "file": "leo.yaml"
