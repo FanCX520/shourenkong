@@ -340,6 +340,11 @@
     "file": "last-call-sutton-falls.yaml"
   },
   {
+    "id": "legend-of-vazduh",
+    "title": "Legend of Vazduh",
+    "file": "legend-of-vazduh.yaml"
+  },
+  {
     "id": "leo",
     "title": "LEO - The Deity&#039;s Wish",
     "file": "leo.yaml"
