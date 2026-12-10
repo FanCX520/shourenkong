@@ -60,6 +60,11 @@
     "file": "bantay-gubat.yaml"
   },
   {
+    "id": "bby-dont-hurt-me",
+    "title": "Furry Companion: BBY DONT HURT ME",
+    "file": "bby-dont-hurt-me.yaml"
+  },
+  {
     "id": "best-friends-for-dinner",
     "title": "Best Friends for Dinner!",
     "file": "best-friends-for-dinner.yaml"
@@ -598,6 +603,11 @@
     "id": "syntaxia",
     "title": "SYNTAXIA",
     "file": "syntaxia.yaml"
+  },
+  {
+    "id": "synthaar",
+    "title": "Synthaar",
+    "file": "synthaar.yaml"
   },
   {
     "id": "tails-from-alteria",

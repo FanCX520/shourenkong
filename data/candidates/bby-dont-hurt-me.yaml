@@ -1,0 +1,26 @@
+id: bby-dont-hurt-me
+title: 'Furry Companion: BBY DONT HURT ME'
+title_en: 'Furry Companion: BBY DONT HURT ME'
+cover: https://img.itch.zone/aW1nLzI4MDIyODI1LnBuZw==/original/xOtWi%2F.png
+description: Rude furry desktop companions with voice commands
+species:
+- 其他
+rating: R18
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- Linux
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://kitt-designs.itch.io/bby-dont-hurt-me
+status: 进行中
+release_date: null
+updated_at: '2026-12-10'
+source: itch
+nsfw: true
+notes: candidate from itch; review then move to data/games/

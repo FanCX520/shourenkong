@@ -1,0 +1,24 @@
+id: synthaar
+title: Synthaar
+title_en: Synthaar
+cover: https://img.itch.zone/aW1nLzE2Mjk0NzI3LnBuZw==/original/ZBahUE.png
+description: A Space Opera Life Simulator Game
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://thauxan-studios.itch.io/synthaar
+status: 进行中
+release_date: null
+updated_at: '2026-12-10'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/
