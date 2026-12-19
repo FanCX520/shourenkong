@@ -1,0 +1,23 @@
+id: furretreat
+title: FurRetreat
+title_en: FurRetreat
+cover: https://img.itch.zone/aW1nLzM0MjI1MTM1LnBuZw==/original/S3%2FUHt.png
+description: Gay furry massage
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://horus0430.itch.io/furretreat
+status: 进行中
+release_date: null
+updated_at: '2026-12-19'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/

@@ -1,0 +1,24 @@
+id: slarpg
+title: Super Lesbian Animal RPG
+title_en: Super Lesbian Animal RPG
+cover: https://img.itch.zone/aW1nLzEwMTg4NjUyLnBuZw==/original/hotBvJ.png
+description: Melody's decided to become a healer.
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://ponett.itch.io/slarpg
+status: 进行中
+release_date: null
+updated_at: '2026-12-19'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/

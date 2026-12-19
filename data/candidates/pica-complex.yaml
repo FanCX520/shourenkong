@@ -1,0 +1,26 @@
+id: pica-complex
+title: Pica Complex
+title_en: Pica Complex
+cover: https://img.itch.zone/aW1nLzI4NDU2MjE4LnBuZw==/original/WCFeXf.png
+description: submission for toxic yuri jam 2026
+species:
+- 其他
+rating: R18
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Linux
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://sepulturegirl.itch.io/pica-complex
+status: 进行中
+release_date: null
+updated_at: '2026-12-19'
+source: itch
+nsfw: true
+notes: candidate from itch; review then move to data/games/

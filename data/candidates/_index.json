@@ -130,6 +130,11 @@
     "file": "cienie.yaml"
   },
   {
+    "id": "coastcafe",
+    "title": "Coast cafe",
+    "file": "coastcafe.yaml"
+  },
+  {
     "id": "come-with-me",
     "title": "Come With Me",
     "file": "come-with-me.yaml"
@@ -238,6 +243,11 @@
     "id": "furdoom",
     "title": "Hexabun - FurDoom",
     "file": "furdoom.yaml"
+  },
+  {
+    "id": "furretreat",
+    "title": "FurRetreat",
+    "file": "furretreat.yaml"
   },
   {
     "id": "furryend",
@@ -470,6 +480,11 @@
     "file": "penumbra-lane.yaml"
   },
   {
+    "id": "pica-complex",
+    "title": "Pica Complex",
+    "file": "pica-complex.yaml"
+  },
+  {
     "id": "pippin-please-adequate-attorney",
     "title": "Pippin Please: Adequate Attorney",
     "file": "pippin-please-adequate-attorney.yaml"
@@ -573,6 +588,11 @@
     "id": "ship",
     "title": "SHIP",
     "file": "ship.yaml"
+  },
+  {
+    "id": "slarpg",
+    "title": "Super Lesbian Animal RPG",
+    "file": "slarpg.yaml"
   },
   {
     "id": "slaughterforest",
