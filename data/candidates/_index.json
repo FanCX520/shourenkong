@@ -600,6 +600,11 @@
     "file": "slaughterforest.yaml"
   },
   {
+    "id": "snow-crew",
+    "title": "Snow Crew",
+    "file": "snow-crew.yaml"
+  },
+  {
     "id": "stararcecho",
     "title": "StarArc Echo",
     "file": "stararcecho.yaml"
