@@ -710,6 +710,11 @@
     "file": "where-the-demon-lurks.yaml"
   },
   {
+    "id": "working-with-the-naughty-list",
+    "title": "WORKING WITH THE NAUGHTY LIST",
+    "file": "working-with-the-naughty-list.yaml"
+  },
+  {
     "id": "x-yze",
     "title": "X-YZE",
     "file": "x-yze.yaml"
