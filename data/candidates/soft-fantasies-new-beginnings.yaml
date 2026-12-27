@@ -1,0 +1,25 @@
+id: soft-fantasies-new-beginnings
+title: 'Soft Fantasies: New Beginnings'
+title_en: 'Soft Fantasies: New Beginnings'
+cover: https://img.itch.zone/aW1nLzM0ODg0MTExLnBuZw==/original/QP9Em%2F.png
+description: Furry weight gain visual novel game
+species:
+- 其他
+rating: R18
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://ziul-walls.itch.io/soft-fantasies-new-beginnings
+status: 进行中
+release_date: null
+updated_at: '2026-12-27'
+source: itch
+nsfw: true
+notes: candidate from itch; review then move to data/games/
