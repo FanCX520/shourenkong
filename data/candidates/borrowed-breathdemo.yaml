@@ -1,0 +1,25 @@
+id: borrowed-breathdemo
+title: Borrowed Breath《喘息之机》Demo
+title_en: Borrowed Breath《喘息之机》Demo
+cover: https://img.itch.zone/aW1nLzM1MDQ0MDg2LnBuZw==/original/duMeQ0.png
+description: 与你的朋友一起逃离深渊  Escape the abyss with your friends
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://hxp52178.itch.io/borrowed-breathdemo
+status: 进行中
+release_date: null
+updated_at: '2026-12-29'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/
