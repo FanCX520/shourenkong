@@ -1,0 +1,25 @@
+id: chub-quest-expeditions
+title: Chub Quest Expeditions
+title_en: Chub Quest Expeditions
+cover: https://img.itch.zone/aW1nLzM1MjY5NjEwLnBuZw==/original/uTVxIR.png
+description: A fat fur rogue like game ~
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://ziul-walls.itch.io/chub-quest-expeditions
+status: 进行中
+release_date: null
+updated_at: '2026-12-31'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/

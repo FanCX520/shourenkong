@@ -130,6 +130,11 @@
     "file": "chalked-out.yaml"
   },
   {
+    "id": "chub-quest-expeditions",
+    "title": "Chub Quest Expeditions",
+    "file": "chub-quest-expeditions.yaml"
+  },
+  {
     "id": "cienie",
     "title": "Cienie",
     "file": "cienie.yaml"
@@ -253,6 +258,11 @@
     "id": "furretreat",
     "title": "FurRetreat",
     "file": "furretreat.yaml"
+  },
+  {
+    "id": "furry-fight-boxing-3d3d",
+    "title": "Furry Fight Boxing 3D(Demo)～オスケモファイト3D(Demo)～",
+    "file": "furry-fight-boxing-3d3d.yaml"
   },
   {
     "id": "furryend",
