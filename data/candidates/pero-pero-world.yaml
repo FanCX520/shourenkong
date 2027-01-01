@@ -1,0 +1,24 @@
+id: pero-pero-world
+title: Pero Pero World / マスコットにべろべろ舐められるワールド
+title_en: Pero Pero World / マスコットにべろべろ舐められるワールド
+cover: https://img.itch.zone/aW1nLzM1NTY5ODExLmpwZw==/original/F1aOvC.jpg
+description: Cute mascots lick your screen, right in your browser!
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Web
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://pikachu0310.itch.io/pero-pero-world
+status: 进行中
+release_date: null
+updated_at: '2027-01-01'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/
