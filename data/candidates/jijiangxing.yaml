@@ -1,0 +1,26 @@
+id: jijiangxing
+title: 稷将行
+title_en: 稷将行
+cover: https://img.itch.zone/aW1nLzM1MzkzNzE1LnBuZw==/original/eEoGuF.png
+description: Available for Windows, macOS, Android
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- macOS
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://loxier.itch.io/jijiangxing
+status: 进行中
+release_date: null
+updated_at: '2027-01-02'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/

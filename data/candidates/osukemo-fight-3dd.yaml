@@ -1,0 +1,25 @@
+id: osukemo-fight-3dd
+title: OSUKEMO FIGHT 3D～オスケモファイト３D～
+title_en: OSUKEMO FIGHT 3D～オスケモファイト３D～
+cover: https://img.itch.zone/aW1nLzM1NjgzODE4LnBuZw==/original/KjS67N.png
+description: Available for Windows, Android
+species:
+- 其他
+rating: 全年龄
+genres:
+- 其他
+platforms:
+- itch.io
+- Windows
+- Android
+engines: []
+features: []
+links:
+- name: itch.io
+  url: https://totomarujapan.itch.io/osukemo-fight-3dd
+status: 进行中
+release_date: null
+updated_at: '2027-01-02'
+source: itch
+nsfw: false
+notes: candidate from itch; review then move to data/games/

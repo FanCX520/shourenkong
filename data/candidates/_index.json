@@ -340,6 +340,16 @@
     "file": "jigsaw-puzzles.yaml"
   },
   {
+    "id": "jijiangxing",
+    "title": "稷将行",
+    "file": "jijiangxing.yaml"
+  },
+  {
+    "id": "kemobeat",
+    "title": "KemoBeat",
+    "file": "kemobeat.yaml"
+  },
+  {
     "id": "kemobomb-remix",
     "title": "Kemobomb Remix",
     "file": "kemobomb-remix.yaml"
@@ -458,6 +468,11 @@
     "id": "oomy",
     "title": "Oomy",
     "file": "oomy.yaml"
+  },
+  {
+    "id": "osukemo-fight-3dd",
+    "title": "OSUKEMO FIGHT 3D～オスケモファイト３D～",
+    "file": "osukemo-fight-3dd.yaml"
   },
   {
     "id": "otiizs-yum-quest",
